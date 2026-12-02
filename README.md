@@ -1,8 +1,23 @@
 <div align="center">
-  <img src="./assets/profile-c.svg" alt="Happy-Momo — Steel Meets Thought" width="100%" />
+  <img src="./assets/profile-full.svg" alt="Happy-Momo profile poster: Steel Meets Thought, with the full biography, guiding quote, practice areas, and values." width="100%" />
 </div>
 
+<details>
+<summary>Text version — searchable, selectable, and accessible</summary>
+
+# Happy-Momo — Steel Meets Thought
+
+*Architecting intelligence — a practice, not a destination.*
+
+Engineering / Knowledge / Human judgment
+
+> Physical intuition meets frontier AI: from the tolerances of a real process to the behavior of a model in the world.
+
+Mechanical engineering / Knowledge systems / Applied AI
+
 ## The through-line
+
+### From physical systems to intelligent ones.
 
 I began in mechanical and vehicle engineering, where constraints, tolerances, and manufacturing are physical facts. Knowledge management, NLP, and knowledge graphs led me to a lasting question: how can industrial knowledge become structured, reusable, and useful to intelligent systems?
 
@@ -23,7 +38,11 @@ Make complex information structured, connected, and useful to people and softwar
 **Applied AI**<br/>
 Bring models into real settings, where reliability and human judgment matter.
 
-**Guiding values:** Creativity · Agency · Taste · Applied AI
+### Guiding values
+
+Creativity · Agency · Taste · Applied AI
+
+</details>
 
 ## A public record of learning
 

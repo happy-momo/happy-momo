@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 2830" role="img" aria-labelledby="title description">
+  <title id="title">Happy-Momo — Steel Meets Thought</title>
+  <desc id="description">A complete profile poster tracing a path from mechanical and vehicle engineering through manufacturing, knowledge management, NLP, knowledge graphs, OT/IT, and applied AI, with continued learning in the humanities and arts. It includes a guiding quote, three fields of practice, and the values creativity, agency, taste, and applied AI.</desc>
+  <rect width="960" height="2830" fill="#0b1230"/>
+  <rect x="22" y="22" width="916" height="2780" fill="#18234e"/>
+
+  <text x="58" y="72" fill="#f3f1e8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="4">HAPPY-MOMO</text>
+  <text x="902" y="72" fill="#d5d9e8" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="end">Engineering / Knowledge / Human judgment</text>
+  <path d="M58 100H902" stroke="#f3f1e8" stroke-width="2"/>
+
+  <text x="58" y="158" fill="#e6ee3f" font-family="Arial, Helvetica, sans-serif" font-size="19" letter-spacing="1.5">ARCHITECTING INTELLIGENCE — A PRACTICE, NOT A DESTINATION</text>
+  <text x="50" y="320" fill="#f3f1e8" font-family="Arial, Helvetica, sans-serif" font-size="148" font-weight="900" letter-spacing="-12">STEEL</text>
+  <text x="184" y="452" fill="#f3f1e8" font-family="Arial, Helvetica, sans-serif" font-size="132" font-weight="900" letter-spacing="-10">MEETS</text>
+  <text x="318" y="584" fill="#e6ee3f" font-family="Arial, Helvetica, sans-serif" font-size="118" font-weight="900" letter-spacing="-9">THOUGHT.</text>
+  <path d="M58 624H902" stroke="#f3f1e8" stroke-width="2"/>
+  <text x="58" y="672" fill="#f3f1e8" font-family="Arial, Helvetica, sans-serif" font-size="28">Physical intuition meets frontier AI: from the tolerances of a real process</text>
+  <text x="58" y="714" fill="#f3f1e8" font-family="Arial, Helvetica, sans-serif" font-size="28">to the behavior of a model in the world.</text>
+  <path d="M58 776H902" stroke="#f3f1e8" stroke-width="2"/>
+  <text x="58" y="840" fill="#e6ee3f" font-family="Courier New, monospace" font-size="20" letter-spacing="1">THE THROUGH-LINE</text>
+  <text x="58" y="900" fill="#f3f1e8" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" letter-spacing="-1">From physical systems to intelligent ones.</text>
+
+  <text x="58" y="982" fill="#f3f1e8" font-family="Arial, Helvetica, sans-serif" font-size="30">
+    <tspan x="58" dy="0">I began in mechanical and vehicle engineering, where</tspan>
+    <tspan x="58" dy="43">constraints, tolerances, and manufacturing are physical</tspan>
+    <tspan x="58" dy="43">facts. Knowledge management, NLP, and knowledge graphs</tspan>
+    <tspan x="58" dy="43">led me to a lasting question: how can industrial knowledge</tspan>
+    <tspan x="58" dy="43">become structured, reusable, and useful to intelligent systems?</tspan>
+  </text>
+
+  <text x="58" y="1245" fill="#f3f1e8" font-family="Arial, Helvetica, sans-serif" font-size="30">
+    <tspan x="58" dy="0">Today I work at the OT/IT seam: close to production</tspan>
+    <tspan x="58" dy="43">realities, building software foundations, and bringing AI</tspan>
+    <tspan x="58" dy="43">into genuine settings. Integration is only the starting line.</tspan>
+    <tspan x="58" dy="43">Capability asks whether it can be built; taste asks</tspan>
+    <tspan x="58" dy="43">whether it deserves to be.</tspan>
+  </text>
+
+  <text x="58" y="1508" fill="#f3f1e8" font-family="Arial, Helvetica, sans-serif" font-size="30">
+    <tspan x="58" dy="0">Alongside technical study, I keep learning through the</tspan>
+    <tspan x="58" dy="43">humanities and the arts—ways to read context, form, and</tspan>
+    <tspan x="58" dy="43">human experience that technical systems alone can miss.</tspan>
+  </text>
+
+  <path d="M58 1640H902" stroke="#f3f1e8" stroke-width="2"/>
+  <text x="58" y="1700" fill="#e6ee3f" font-family="Courier New, monospace" font-size="20" letter-spacing="1">A GUIDING THOUGHT</text>
+  <text x="58" y="1760" fill="#f3f1e8" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">
+    <tspan x="58" dy="0">“The future belongs to those who comprehend</tspan>
+    <tspan x="58" dy="44">the weight of steel as fluently as the weights</tspan>
+    <tspan x="58" dy="44">of an attention head.”</tspan>
+  </text>
+
+  <path d="M58 1900H902" stroke="#f3f1e8" stroke-width="2"/>
+  <text x="58" y="1960" fill="#f3f1e8" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" letter-spacing="-1">Fields of practice</text>
+
+  <path d="M58 2010H902" stroke="#e6ee3f" stroke-width="3"/>
+  <text x="58" y="2060" fill="#e6ee3f" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700">Industrial intelligence</text>
+  <text x="58" y="2106" fill="#f3f1e8" font-family="Arial, Helvetica, sans-serif" font-size="29">
+    <tspan x="58" dy="0">Ground technical decisions in manufacturing constraints</tspan>
+    <tspan x="58" dy="40">and production realities.</tspan>
+  </text>
+
+  <path d="M58 2208H902" stroke="#e6ee3f" stroke-width="3"/>
+  <text x="58" y="2258" fill="#e6ee3f" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700">Knowledge systems</text>
+  <text x="58" y="2304" fill="#f3f1e8" font-family="Arial, Helvetica, sans-serif" font-size="29">
+    <tspan x="58" dy="0">Make complex information structured, connected, and</tspan>
+    <tspan x="58" dy="40">useful to people and software.</tspan>
+  </text>
+
+  <path d="M58 2406H902" stroke="#e6ee3f" stroke-width="3"/>
+  <text x="58" y="2456" fill="#e6ee3f" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700">Applied AI</text>
+  <text x="58" y="2502" fill="#f3f1e8" font-family="Arial, Helvetica, sans-serif" font-size="29">
+    <tspan x="58" dy="0">Bring models into real settings, where reliability and</tspan>
+    <tspan x="58" dy="40">human judgment matter.</tspan>
+  </text>
+
+  <path d="M58 2602H902" stroke="#f3f1e8" stroke-width="2"/>
+  <text x="58" y="2662" fill="#e6ee3f" font-family="Courier New, monospace" font-size="20" letter-spacing="1">GUIDING VALUES</text>
+  <text x="58" y="2722" fill="#f3f1e8" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">Creativity · Agency · Taste · Applied AI</text>
+  <path d="M58 2762H902" stroke="#f3f1e8" stroke-width="2"/>
+</svg>
