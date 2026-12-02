@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="title description">
+  <title id="title">Happy-Momo — Steel Meets Thought</title>
+  <desc id="description">A midnight indigo profile banner with oversized typography, an engineering-to-intelligence statement, and a concise career summary.</desc>
+  <rect width="960" height="560" fill="#0b1230"/>
+  <rect x="22" y="22" width="916" height="516" fill="#18234e"/>
+  <path d="M50 72H910" stroke="#f3f1e8" stroke-width="2"/>
+  <text x="52" y="58" fill="#f3f1e8" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="3">HAPPY-MOMO</text>
+  <text x="908" y="58" fill="#d5d9e8" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="end">Engineering / Knowledge / Human judgment</text>
+  <text x="52" y="119" fill="#e6ee3f" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="1">ARCHITECTING INTELLIGENCE — A PRACTICE, NOT A DESTINATION</text>
+  <text x="48" y="232" fill="#f3f1e8" font-family="DejaVu Sans, Arial, sans-serif" font-size="132" font-weight="900" letter-spacing="-11">STEEL</text>
+  <text x="170" y="335" fill="#f3f1e8" font-family="DejaVu Sans, Arial, sans-serif" font-size="122" font-weight="900" letter-spacing="-10">MEETS</text>
+  <text x="330" y="436" fill="#e6ee3f" font-family="DejaVu Sans, Arial, sans-serif" font-size="112" font-weight="900" letter-spacing="-9">THOUGHT.</text>
+  <path d="M52 468H590" stroke="#f3f1e8" stroke-width="2"/>
+  <text x="52" y="501" fill="#f3f1e8" font-family="Arial, Helvetica, sans-serif" font-size="19">Physical intuition meets frontier AI: from the tolerances of a real process</text>
+  <text x="52" y="529" fill="#f3f1e8" font-family="Arial, Helvetica, sans-serif" font-size="19">to the behavior of a model in the world.</text>
+  <path d="M718 462H908" stroke="#f3f1e8" stroke-width="2"/>
+  <text x="718" y="490" fill="#d5d9e8" font-family="Courier New, monospace" font-size="16">Mechanical engineering</text>
+  <text x="718" y="514" fill="#d5d9e8" font-family="Courier New, monospace" font-size="16">Knowledge systems</text>
+  <text x="718" y="538" fill="#d5d9e8" font-family="Courier New, monospace" font-size="16">Applied AI</text>
+</svg>

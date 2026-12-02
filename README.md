@@ -1,26 +1,30 @@
 <div align="center">
-  <img src="./assets/scroll.svg" alt="Happy Momo — Industrial Intelligence" width="100%" />
+  <img src="./assets/profile-c.svg" alt="Happy-Momo — Steel Meets Thought" width="100%" />
 </div>
 
-<br/>
+## The through-line
+
+I began in mechanical and vehicle engineering, where constraints, tolerances, and manufacturing are physical facts. Knowledge management, NLP, and knowledge graphs led me to a lasting question: how can industrial knowledge become structured, reusable, and useful to intelligent systems?
+
+Today I work at the OT/IT seam: close to production realities, building software foundations, and bringing AI into genuine settings. Integration is only the starting line. Capability asks whether it can be built; taste asks whether it deserves to be.
+
+Alongside technical study, I keep learning through the humanities and the arts—ways to read context, form, and human experience that technical systems alone can miss.
+
+> “The future belongs to those who comprehend the weight of steel as fluently as the weights of an attention head.”
+
+## Fields of practice
+
+| **Industrial intelligence** | Ground technical decisions in manufacturing constraints and production realities. |
+|:--|:--|
+| **Knowledge systems** | Make complex information structured, connected, and useful to people and software. |
+| **Applied AI** | Bring models into real settings, where reliability and human judgment matter. |
+
+**Guiding values:** Creativity · Agency · Taste · Applied AI
+
+## A public record of learning
 
 <div align="center">
-  <table border="0" cellspacing="0" cellpadding="6">
-    <tr>
-      <td valign="top" align="center">
-        <img height="180" src="https://cdn.jsdelivr.net/gh/happy-momo/happy-momo@main/dist/github-stats.svg" />
-      </td>
-      <td valign="top" align="center">
-        <img height="180" src="https://cdn.jsdelivr.net/gh/happy-momo/happy-momo@main/dist/top-langs.svg" />
-      </td>
-    </tr>
-  </table>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/happy-momo/happy-momo@output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/happy-momo/happy-momo@output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution activity" width="100%" />
 </div>
 
 <br/>
