@@ -28,16 +28,16 @@ Bring models into real settings, where reliability and human judgment matter.
 ## A public record of learning
 
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/happy-momo/happy-momo@output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution activity" width="100%" />
+  <img src="https://raw.githubusercontent.com/happy-momo/happy-momo/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution activity" width="100%" />
 </div>
 
 <br/>
 
 <div align="center">
   <a href="https://happy-momo.github.io/momo.github.io/">
-    <img src="./assets/btn-site.svg" alt="Personal Site" />
+    <img src="./assets/btn-site.svg?v=20261202" alt="Personal Site" />
   </a>
   <a href="https://happy-momo.github.io/momo-projects.github.io/">
-    <img src="./assets/btn-projects.svg" alt="Projects" />
+    <img src="./assets/btn-projects.svg?v=20261202" alt="Projects" />
   </a>
 </div>
