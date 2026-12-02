@@ -19,7 +19,7 @@ jobs:
         with:
           github_user_name: happy-momo
           outputs: |
-            dist/github-contribution-grid-snake-dark.svg?color_snake=#E8D4AA&color_dots=#1A1408,#3A2A0A,#8A6A2A,#B8922A,#E8D4AA
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#f3f1e8&color_dots=#18234e,#303b69,#6672a4,#aab2d1,#e6ee3f
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - uses: crazy-max/ghaction-github-pages@v4

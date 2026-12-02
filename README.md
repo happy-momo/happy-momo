@@ -14,10 +14,14 @@ Alongside technical study, I keep learning through the humanities and the arts�
 
 ## Fields of practice
 
-| **Industrial intelligence** | Ground technical decisions in manufacturing constraints and production realities. |
-|:--|:--|
-| **Knowledge systems** | Make complex information structured, connected, and useful to people and software. |
-| **Applied AI** | Bring models into real settings, where reliability and human judgment matter. |
+**Industrial intelligence**<br/>
+Ground technical decisions in manufacturing constraints and production realities.
+
+**Knowledge systems**<br/>
+Make complex information structured, connected, and useful to people and software.
+
+**Applied AI**<br/>
+Bring models into real settings, where reliability and human judgment matter.
 
 **Guiding values:** Creativity · Agency · Taste · Applied AI
 
